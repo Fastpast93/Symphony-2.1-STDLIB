@@ -33,8 +33,8 @@ Null terminated ASCII. Supported control codes are `\n`, `\t`, `\r`. and `\b`.
 ### Char
 Single byte ASCII characters. Control codes not supported.
 
-### Pascal strings
-Pascal strings can be added though are not a big focus because of being somewhat difficult to calculate at runtime, as opposed to a single `NUL`.
+### Non-null terminated strings
+These can be added though are not a big focus because of being somewhat difficult to calculate at runtime, as opposed to a single `NUL`.
 
 ### Static array
 Static array with any of the above. Each item must be the same size, or have another array that stores the size of items at the same index.
