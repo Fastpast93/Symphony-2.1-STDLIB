@@ -34,7 +34,7 @@ Null terminated ASCII. Supported control codes are `\n`, `\t`, `\r`. and `\b`.
 Single byte ASCII characters. Control codes not supported.
 
 ### Non-null terminated strings
-These can be added though are not a big focus because of being somewhat difficult to calculate at runtime, as opposed to a single `NUL`.
+These can be added though are not a big focus. `strlenop` mnemonic is especially made for this, taking a destination register, a string label, and a label right after the string.
 
 ### Static array
 Static array with any of the above. Each item must be the same size, or have another array that stores the size of items at the same index.
