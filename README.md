@@ -1,5 +1,4 @@
-> [!IMPORTANT]
-> - Further development should be on Symphony 2.2, an improved version of 2.1 (repository: https://github.com/Fastpast93/Symphony-2.2)
+
 
 # Symphony-2.1-STDLIB
 The standard library for Symphony 2.1 and later versions.
