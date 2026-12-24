@@ -19,14 +19,17 @@ If writing a variadic function, save `bp`, load from `bp`-4 and so on until numb
 This can also be used if you need to pass more data than registers can provide.
 
 ## Exit codes
+Please note that the decimal values of these exit codes are in 16 bit two's complement. This removes the need to load exit codes from memory, which the old convention used.
 | Decimal value | Hex value | Type |
 | ---           | ---       | ---  |
 | 0             | 0x0       | Success |
 | 1             | 0x1       | Warning |
-| -1            | 0xFFFFFFFF| OverflowError |
-| -2            | 0xFFFFFFFE| ArgumentError |
+| -1            | 0xFFFF| OverflowError |
+| -2            | 0xFFFE| ArgumentError |
 
-I'll likely add more in the future.
+More will be added as needed.
+Each library will have an exposed variable `ExitCode` that you can read from. 
+(Originally, `r2` returned an exit code. But I have realized using that register for arguments and returns is far more intuitive. Whereas reserving just 4 bytes per library to store and error code
 
 ## Supported data types
 ### Strings
