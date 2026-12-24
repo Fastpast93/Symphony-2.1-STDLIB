@@ -1,6 +1,22 @@
 # Symphony-2.1-STDLIB
 The standard library for Symphony 2.1 and later versions.
 
+> [!NOTE]
+> Libraries are currently a work in progress. These are the current libraries being worked on.
+> 
+## string
+`strlen`
+## math
+`pow`
+`factorial`
+## mem
+`copy`
+`cmp`
+`malloc`
+## io
+`print`
+`printChar`
+
 # Standard/Convention
 ## Calling Convention (subroutines and functions standard)
 Registers are callee saved.
